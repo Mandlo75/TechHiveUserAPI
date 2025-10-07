@@ -1,0 +1,6 @@
+@TechHiveUserAPI_HostAddress = http://localhost:5014
+
+GET {{TechHiveUserAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

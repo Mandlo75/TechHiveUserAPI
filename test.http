@@ -1,0 +1,49 @@
+POST http://localhost:5014/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "password"
+}
+
+
+### Create User
+POST http://localhost:5014/api/users
+Content-Type: application/json
+
+{
+  "name": "Sukoluhle Sifani",
+  "email": "suko@nust.ac.zw",
+  "department": "ICT"
+}
+
+### Get All Users
+GET http://localhost:5014/api/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
+
+
+### Get User by ID
+GET http://localhost:5014/api/users/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
+### Update User
+PUT http://localhost:5014/api/users/3
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
+{
+  "id": 3,
+  "name": "Sithandlie Ndlovu",
+  "email": "sndlovu45@gmail.com",
+  "department": "ICT"
+}
+
+### Delete User
+DELETE http://localhost:5014/api/users/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
+
+### Get Users (Paginated)
+GET http://localhost:5014/api/users?page=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
+
+### Get User by ID
+GET http://localhost:5014/api/users/9999
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImFkbWluIiwibmJmIjoxNzU5NzU2NDcxLCJleHAiOjE3NTk3NjAwNzEsImlhdCI6MTc1OTc1NjQ3MX0.LQu3uCeDL6idSF79uYRwW5Iy_eeeS3zjLHoTFQfFBwE
